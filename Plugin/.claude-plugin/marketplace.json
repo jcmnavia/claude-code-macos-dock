@@ -1,0 +1,13 @@
+{
+  "name": "dockling",
+  "owner": {
+    "name": "jcmn.dev"
+  },
+  "plugins": [
+    {
+      "name": "dockling",
+      "source": "./",
+      "description": "Lets the mascot on your Dock act out what Claude Code is doing."
+    }
+  ]
+}
